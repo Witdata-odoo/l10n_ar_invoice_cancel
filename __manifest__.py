@@ -1,6 +1,6 @@
 {
     'name': 'Restricción Cancelación Facturas Electrónicas ARCA',
-    'version': '18.0',
+    'version': '17.0',
     'category': 'Accounting',
     'countries': ['ar'],
     'icon': '/base/static/img/country_flags/ar.png',
